@@ -3,6 +3,32 @@
     <channel>
         <title>Wimi</title>
         <item>
+            <title>1.4.4</title>
+            <pubDate>Tue, 08 Dec 2026 15:50:39 +0100</pubDate>
+            <link>https://github.com/nick-friedrich/wimi-releases</link>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>1.4.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Canvas fixes from your reports, plus a simpler menu bar.
+
+### Fixed
+- Canvas: swiping or scrolling past windows no longer focuses them, so long swipes stay smooth instead of stalling, jumping back or switching apps.
+- Canvas: clicking a window that's partly on screen no longer scrolls the canvas. A window wider than the screen stays where you scrolled it.
+- Canvas: Spread out now separates windows whose app won't let them get as narrow as the canvas asked (they used to stay overlapping).
+- Canvas: resizing a window whose other side touches the screen edge no longer scrolls the canvas and pushes the windows around.
+- Canvas: Join layout keeps the window where it is and at its size.
+- Canvas: while you move a window, the canvas scrolls only with the pointer at the screen edge, no longer when the window itself touches it. A window let go partly off screen stays there instead of sliding into view.
+
+### Improved
+- Wimi now has a single menu bar item. The workspace number and the keep-awake timer show next to its icon, and its menu switches layouts on each display, joins all windows, shows the desktop, switches workspaces and moves the focused window to another one.
+- You can use Wimi from just the menu bar, just the drawer or just the workspace bar. The drawer can be turned off (Settings → Drawer, or the menu bar); shortcuts and ⌥Tab still open it.
+- The workspace bar's right-click menu adds Keep Awake and the drawer's settings.
+- The Wimi Pro trial is now 7 days for new installs. If your trial already started, it keeps its 30 days.
+- The License tab says when the launch price ends and what Pro costs afterwards.
+]]></description>
+            <enclosure url="https://github.com/nick-friedrich/wimi-releases/releases/download/v1.4.4/Wimi-1.4.4-20.dmg" length="7388522" type="application/octet-stream" sparkle:edSignature="5JX12ti2J76B6EK5LcgQ6JIs3g2hGmj6LOTnZTiwPcG9Ksi8M2EgcqHSu5vs5vg8BRUvgQPaYBX402MVYr7wAg=="/>
+        </item>
+        <item>
             <title>1.4.0</title>
             <pubDate>Fri, 27 Nov 2026 09:54:43 +0100</pubDate>
             <link>https://github.com/nick-friedrich/wimi-releases</link>
