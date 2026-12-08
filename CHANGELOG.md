@@ -2,6 +2,25 @@
 
 Downloads for every version are on the [Releases](https://github.com/nick-friedrich/wimi-releases/releases) page.
 
+## 1.4.4
+
+Canvas fixes from your reports, plus a simpler menu bar.
+
+### Fixed
+- Canvas: swiping or scrolling past windows no longer focuses them, so long swipes stay smooth instead of stalling, jumping back or switching apps.
+- Canvas: clicking a window that's partly on screen no longer scrolls the canvas. A window wider than the screen stays where you scrolled it.
+- Canvas: Spread out now separates windows whose app won't let them get as narrow as the canvas asked (they used to stay overlapping).
+- Canvas: resizing a window whose other side touches the screen edge no longer scrolls the canvas and pushes the windows around.
+- Canvas: Join layout keeps the window where it is and at its size.
+- Canvas: while you move a window, the canvas scrolls only with the pointer at the screen edge, no longer when the window itself touches it. A window let go partly off screen stays there instead of sliding into view.
+
+### Improved
+- Wimi now has a single menu bar item. The workspace number and the keep-awake timer show next to its icon, and its menu switches layouts on each display, joins all windows, shows the desktop, switches workspaces and moves the focused window to another one.
+- You can use Wimi from just the menu bar, just the drawer or just the workspace bar. The drawer can be turned off (Settings → Drawer, or the menu bar); shortcuts and ⌥Tab still open it.
+- The workspace bar's right-click menu adds Keep Awake and the drawer's settings.
+- The Wimi Pro trial is now 7 days for new installs. If your trial already started, it keeps its 30 days.
+- The License tab says when the launch price ends and what Pro costs afterwards.
+
 ## 1.4.0
 
 Try Canvas, a new experimental layout where windows stay wherever you put them on a desktop wider than your screen.

@@ -5,7 +5,7 @@ A macOS menu bar app that puts window switching, window layouts, an app launcher
 > Wimi is closed source. This repository is used only for **downloads, release notes and feedback**.
 
 > [!NOTE]
-> **Wimi is free to use.** **Wimi Pro** adds advanced layouts, workspaces, clipboard history and more for **$19.99 once** (plus tax, no subscription, 2 Macs). Every download starts with **30 days of Pro**, no account or card needed. Afterwards Wimi keeps working on the free plan. **[Pricing and launch offer →](https://getwimi.app/#pricing)**
+> **Wimi is free to use.** **Wimi Pro** adds advanced layouts, workspaces, clipboard history and more for **$19.99 once** (plus tax, no subscription, 2 Macs). Every download starts with **7 days of Pro**, no account or card needed. Afterwards Wimi keeps working on the free plan. **[Pricing and launch offer →](https://getwimi.app/#pricing)**
 
 ![Wimi switching four windows between layouts](media/wimi-demo.gif)
 
