@@ -54,6 +54,7 @@ shasum -a 256 ~/Downloads/Wimi-*.dmg
 - **Staged window size:** size the staged window with a slider or by dragging its edges, per display and workspace.
 - **Workspaces:** Hyper 1–9 switches between nine workspaces with a slide; Hyper ⇧1–9 sends the focused window to one.
 - **Workspace bar:** every workspace and that display's windows in a bar on each display, plus the workspace number in the menu bar.
+- **Wallpapers:** a picture for each workspace, macOS Space and display, from one folder or chosen one by one.
 - **Always-visible strip:** a slim window strip that stays on screen.
 - **Clipboard history:** text and images, search, paste. Off until you turn it on.
 - **Glass themes:** Glass, Liquid Glass, Sheet and Midnight backgrounds.

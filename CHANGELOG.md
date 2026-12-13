@@ -2,6 +2,21 @@
 
 Downloads for every version are on the [Releases](https://github.com/nick-friedrich/wimi-releases/releases) page.
 
+## 1.5.0
+
+A wallpaper for every workspace and macOS Space, and windows that come back where you left them.
+
+### New
+- Wallpapers for each workspace, macOS Space and display (Pro). Choose one folder and everything gets its own picture from it, in order or at random, changing as often as you like. Or pick images one by one. Turn it on in Settings → Workspaces. Wimi never changes your macOS wallpaper.
+- Reopen windows where they were (Pro): when you open an app again, or after a restart, its windows return to their workspace and place in the layout. Off by default, in Settings → Workspaces.
+- A separate layout on each macOS Space: quarters on one, 2/3–1/3 on the next. Off by default, in Settings → Layouts.
+
+### Improved
+- With windows grouped by workspace, the switcher lists those on other macOS Spaces in their own "Other Spaces" group, and ⌥Tab starts at the window you used before.
+
+### Fixed
+- With windows from all macOS Spaces in the window switcher, ⌥Tab now offers the window you just left on another Space next, instead of listing other Spaces' windows last.
+
 ## 1.4.4
 
 Canvas fixes from your reports, plus a simpler menu bar.
