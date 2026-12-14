@@ -3,6 +3,20 @@
     <channel>
         <title>Wimi</title>
         <item>
+            <title>1.5.1</title>
+            <pubDate>Mon, 14 Dec 2026 10:27:33 +0100</pubDate>
+            <link>https://github.com/nick-friedrich/wimi-releases</link>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[A fix for Scrolling and Canvas.
+
+### Fixed
+- Scrolling and Canvas: quitting an app no longer makes the view jump to the app you used before it. The window next to it gets the focus instead.
+]]></description>
+            <enclosure url="https://github.com/nick-friedrich/wimi-releases/releases/download/v1.5.1/Wimi-1.5.1-22.dmg" length="7781972" type="application/octet-stream" sparkle:edSignature="DExI0nnn4FX4cEpGsGioNUo697qX/9bZ+g3qnSrWEq4fdDi2VaHPb0AUKdsKIthZSQGZ4mf4v3wO0u5XAas9DA=="/>
+        </item>
+        <item>
             <title>1.5.0</title>
             <pubDate>Sun, 13 Dec 2026 07:58:06 +0100</pubDate>
             <link>https://github.com/nick-friedrich/wimi-releases</link>

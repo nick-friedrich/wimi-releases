@@ -2,6 +2,13 @@
 
 Downloads for every version are on the [Releases](https://github.com/nick-friedrich/wimi-releases/releases) page.
 
+## 1.5.1
+
+A fix for Scrolling and Canvas.
+
+### Fixed
+- Scrolling and Canvas: quitting an app no longer makes the view jump to the app you used before it. The window next to it gets the focus instead.
+
 ## 1.5.0
 
 A wallpaper for every workspace and macOS Space, and windows that come back where you left them.
