@@ -3,6 +3,20 @@
     <channel>
         <title>Wimi</title>
         <item>
+            <title>1.5.2</title>
+            <pubDate>Tue, 15 Dec 2026 15:49:33 +0100</pubDate>
+            <link>https://github.com/nick-friedrich/wimi-releases</link>
+            <sparkle:version>23</sparkle:version>
+            <sparkle:shortVersionString>1.5.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Windows stay where they are when Wimi updates itself.
+
+### Improved
+- Restarting Wimi after a crash, and updates from this version on, leave your windows where they are: a Scrolling strip, parked windows and other workspaces no longer jump onto the screen and back. (This update itself still brings them out once.)
+]]></description>
+            <enclosure url="https://github.com/nick-friedrich/wimi-releases/releases/download/v1.5.2/Wimi-1.5.2-23.dmg" length="7789179" type="application/octet-stream" sparkle:edSignature="pfaGK9UDFZJe+JOfIAneLszhIqNeakOh/yL57Anwt1zAryWQIwa8NhZxI5+B0E70bU5ETEd0qjbdZKEsvfK1Dw=="/>
+        </item>
+        <item>
             <title>1.5.1</title>
             <pubDate>Mon, 14 Dec 2026 10:27:33 +0100</pubDate>
             <link>https://github.com/nick-friedrich/wimi-releases</link>

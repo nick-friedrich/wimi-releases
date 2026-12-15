@@ -2,6 +2,13 @@
 
 Downloads for every version are on the [Releases](https://github.com/nick-friedrich/wimi-releases/releases) page.
 
+## 1.5.2
+
+Windows stay where they are when Wimi updates itself.
+
+### Improved
+- Restarting Wimi after a crash, and updates from this version on, leave your windows where they are: a Scrolling strip, parked windows and other workspaces no longer jump onto the screen and back. (This update itself still brings them out once.)
+
 ## 1.5.1
 
 A fix for Scrolling and Canvas.
