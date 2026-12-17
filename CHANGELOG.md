@@ -2,6 +2,28 @@
 
 Downloads for every version are on the [Releases](https://github.com/nick-friedrich/wimi-releases/releases) page.
 
+## 1.6.0
+
+Keep one workspace on a second display, let background apps work without interrupting you, and run commands by name from the drawer.
+
+### New
+- Right-click a workspace and choose Pin to Display to keep it visible while your other screens switch together. Wimi remembers the pin when you reconnect.
+- Press Hyper K (⌃⌥⌘K) or ⌘4 in the drawer to search shortcuts by action or key. Click a result or press Return to run it, even without an assigned shortcut. Extensions now use ⌘5–⌘9 and Settings uses ⌘, (Command-comma).
+- Toggle macOS Dock auto-hide with Hyper ⇧B (⌃⌥⇧⌘B). Search for Dock in Settings → Shortcuts to change it.
+- Open Workspaces with ⌘2 in the drawer to name workspaces, preview layouts, drag windows between workspaces and manage background behavior. Layout moves to ⌘3.
+- Find Windows, Workspaces and Layout in the same order in both bars. Right-click a window or workspace for its actions, and choose between Fixed templates, Scrolling and experimental Canvas in Layout.
+- Search Settings → Shortcuts by action or key combination. Show or hide the Workspace Bar with Hyper B (⌃⌥⌘B), or record your own shortcut.
+- Right-click a workspace number and choose Keep in Background to prevent apps from switching workspaces on their own. You can still switch with ⌘Tab, a Dock icon click or Wimi.
+- Choose Apps, Clipboard, Emoji, Keep Awake and Calendar during setup or in Settings → Extensions. New installs start with all five off.
+
+### Improved
+- Right-click a floating window and choose Join Layout to put it back in the active layout.
+- The Drawer now uses one compact size. Top and bottom Drawers show all the same window and workspace controls as side Drawers.
+
+### Fixed
+- The drawer stays open while you move into a context menu or submenu outside its edge.
+- Windows that reappear while parked keep their original workspace when you switch back and forth.
+
 ## 1.5.2
 
 Windows stay where they are when Wimi updates itself.
