@@ -2,6 +2,13 @@
 
 Downloads for every version are on the [Releases](https://github.com/nick-friedrich/wimi-releases/releases) page.
 
+## 1.6.1
+
+Hidden windows stay out of sight on side-by-side monitors.
+
+### Fixed
+- Fixed a bug that left parts of hidden windows visible along the bottom of the next screen when macOS moved their title bars up.
+
 ## 1.6.0
 
 Keep one workspace on a second display, let background apps work without interrupting you, and run commands by name from the drawer.

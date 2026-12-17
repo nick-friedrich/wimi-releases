@@ -3,6 +3,20 @@
     <channel>
         <title>Wimi</title>
         <item>
+            <title>1.6.1</title>
+            <pubDate>Thu, 17 Dec 2026 16:18:36 +0100</pubDate>
+            <link>https://github.com/nick-friedrich/wimi-releases</link>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>1.6.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Hidden windows stay out of sight on side-by-side monitors.
+
+### Fixed
+- Fixed a bug that left parts of hidden windows visible along the bottom of the next screen when macOS moved their title bars up.
+]]></description>
+            <enclosure url="https://github.com/nick-friedrich/wimi-releases/releases/download/v1.6.1/Wimi-1.6.1-25.dmg" length="8158438" type="application/octet-stream" sparkle:edSignature="oDXJzcPrETISnCyAjfr/+Dwv4Lwi0tX/X7PFK/GzisZrJ/MGEEScgb8J/25ShdZ8TL2r6fNDiH5TFPdR9od7AQ=="/>
+        </item>
+        <item>
             <title>1.6.0</title>
             <pubDate>Thu, 17 Dec 2026 13:32:37 +0100</pubDate>
             <link>https://github.com/nick-friedrich/wimi-releases</link>
