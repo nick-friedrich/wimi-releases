@@ -50,7 +50,7 @@ shasum -a 256 ~/Downloads/Wimi-*.dmg
 
 ### Pro
 
-- **Advanced layouts:** thirds, quarters, 2/3–1/3, stacked and main+side layouts.
+- **Advanced layouts:** thirds, quarters, 2/3–1/3, stacked and main+side layouts, and Dwindle, which splits the focused tile for each new window. Save the layouts of all your displays as a preset.
 - **Staged window size:** size the staged window with a slider or by dragging its edges, per display and workspace.
 - **Workspaces:** Hyper 1–9 switches between nine workspaces with a slide; Hyper ⇧1–9 sends the focused window to one.
 - **Workspace bar:** every workspace and that display's windows in a bar on each display, plus the workspace number in the menu bar.

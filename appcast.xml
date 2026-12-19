@@ -3,6 +3,45 @@
     <channel>
         <title>Wimi</title>
         <item>
+            <title>1.7.0</title>
+            <pubDate>Sat, 19 Dec 2026 12:39:11 +0100</pubDate>
+            <link>https://github.com/nick-friedrich/wimi-releases</link>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Dwindle tiling, layouts for your whole desk, app rules, and much better keyboard control across displays.
+
+### New
+- Try Dwindle, a tiling layout without fixed slots (Pro). Each new window splits the focused tile. Drag shared edges to resize neighbors, flip the layout, or change the direction of a split. When you unplug a display, its windows wait behind your tiles instead of shrinking them.
+- Save the layouts of all your displays as a named preset and restore it from the Layout menu or with a shortcut (Pro).
+- Apply a layout to all displays or macOS Spaces from the drawer’s Layout tab. Set a default for new displays and Spaces in Settings → Layouts.
+- Right-click a window and choose Always Open [App] In to send it and future windows from that app to a workspace. Manage assignments in Settings → App Rules. Choose a workspace with Keep in Background to avoid automatic switches.
+- Settings windows and menu bar utilities that Wimi recognizes float instead of taking a slot. Change this in Settings → App Rules, or use Join Layout for a single window.
+- Cycle parked windows in the focused slot with Hyper P, or Hyper ⇧P to go back. Hyper M focuses the next display.
+- Switch to the next or previous workspace with Hyper W or Hyper ⇧W. Both skip pinned workspaces. Change any of these in Settings → Shortcuts.
+- Let the mouse pointer follow when a shortcut moves the focus. Turn on Move pointer to the focused window in Settings → Shortcuts.
+- Switch workspaces and change layouts beside the Dock with Dock Controls, even with the workspace bar off. Right-click either side to hide the background or open its settings.
+- Choose Minimal, Dock Controls or Workspace Bar during the Welcome Tour.
+- Identify Displays briefly shows the number and current layout on each screen. Display menus now include positions such as Left and Right for simple arrangements.
+- In Settings → Layouts, turn on “Preview windows between displays” to see and click the part of a Scrolling or Canvas window left at a shared edge. Off by default. Requires Screen Recording access.
+
+### Improved
+- Choose a display in the drawer’s Layout tab to change its layout from any screen. Hover over a numbered display to see which monitor it is.
+- Make the workspace bar’s app icons bigger with the Icon size slider, or pick a preset from the bar’s right-click menu.
+- Fade the workspace bar’s background, down to none at all for a transparent bar like the macOS menu bar.
+- The workspace bar has its own Settings page with its options, appearance and pinned apps.
+- Liquid Glass bends the desktop around the edges of the drawer, Dock Controls and workspace bar on supported macOS 27 systems. You can fade the glass without dimming the controls.
+
+### Fixed
+- Switching workspaces from a pinned display now moves keyboard focus to the workspace you switched to, even when it’s already visible.
+- Closing a window brings back the one it displaced, even if another slot parked a window more recently. Wimi also notices windows that close without telling it.
+- Windows with tabs, like in Finder, keep one place in a layout. Switching, opening or closing tabs no longer moves the window to another slot or leaves an empty column in Scrolling.
+- Wimi now rechecks parked windows when your Mac or displays wake up, even if the display arrangement stayed the same.
+- The drawer’s icon bar stays inside the screen edge when the Layout tab is open.
+]]></description>
+            <enclosure url="https://github.com/nick-friedrich/wimi-releases/releases/download/v1.7.0/Wimi-1.7.0-26.dmg" length="8811690" type="application/octet-stream" sparkle:edSignature="OtoSPg6bpByXh4MMY2SckRzfR7PvKh2sZu+qpQLvhSzTHfA1DVMhJamYxrHNRgQhWu2RrKo/FbhAWmwXKFBeDg=="/>
+        </item>
+        <item>
             <title>1.6.1</title>
             <pubDate>Thu, 17 Dec 2026 16:18:36 +0100</pubDate>
             <link>https://github.com/nick-friedrich/wimi-releases</link>
