@@ -2,6 +2,29 @@
 
 Downloads for every version are on the [Releases](https://github.com/nick-friedrich/wimi-releases/releases) page.
 
+## 1.8.0
+
+Control Wimi from the terminal, keep your settings in a text file, and follow windows as they move between layouts and workspaces.
+
+### New
+- Your settings are now a text file: `~/.config/wimi/config.json`. Edit it in any editor, keep it with your dotfiles or let an AI agent change it, and Wimi applies it when you save. Changes you make in Settings are written back. A mistake in the file is explained and changes nothing.
+- Back up, restore, import and export settings in Settings → Configuration. Wimi keeps the last 30 versions by itself.
+- The `wimi` command controls Wimi from scripts, the terminal or an AI agent: list and move windows, switch workspaces, apply layouts and presets, and change settings. Turn it on in Settings → Configuration.
+- With shared-edge previews enabled and Screen Recording access, choose Left, Center or Right for the active window in Scrolling from the drawer, Settings or the Layout menu. Automatic keeps the existing behavior.
+
+### Improved
+- Scrolling and Canvas do less work when your Mac is busy or you quickly reverse direction.
+- Both Dock controls now slide in and out with the Dock instead of lingering after it hides.
+- With Screen Recording access, enhanced window animations also cover parking, restoring and cycling parked windows with Hyper P.
+- Faster workspace switching with a shorter slide and parallel snapshots across displays.
+- With Screen Recording access, Wimi slides snapshots between workspaces and animates each window’s position and size when switching layouts or swapping two windows on the same display. Turn off “Enhanced window animations” in Settings → Appearance to keep the individual window animation.
+- Settings → Appearance now offers to allow Screen Recording when enhanced window animations need it.
+
+### Fixed
+- Dragging a window or moving it by shortcut into Dwindle now splits the target tile when space is available.
+- Avoid stretching old window snapshots during restore and at shared display edges after startup.
+- Recover newly visible windows that miss automatic tiling in an already managed app, including Safari.
+
 ## 1.7.0
 
 Dwindle tiling, layouts for your whole desk, app rules, and much better keyboard control across displays.

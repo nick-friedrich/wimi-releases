@@ -48,6 +48,8 @@ shasum -a 256 ~/Downloads/Wimi-*.dmg
 - **Keep Awake:** stop the Mac from sleeping for a set time.
 - **Hyper key:** optionally turns Caps Lock into ⌃⌥⌘ for your own shortcuts.
 
+- **Settings file and `wimi` command:** your settings as a JSON file, and a command line tool for scripts and AI agents. See [CONFIGURATION.md](CONFIGURATION.md).
+
 ### Pro
 
 - **Advanced layouts:** thirds, quarters, 2/3–1/3, stacked and main+side layouts, and Dwindle, which splits the focused tile for each new window. Save the layouts of all your displays as a preset.
