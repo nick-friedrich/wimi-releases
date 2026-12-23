@@ -6,8 +6,8 @@ Your settings live in `~/.config/wimi/config.json`. Edit them in any editor: Wim
 
 ```json
 {
-  "$schema": "https://getwimi.app/schema/v1.json",
-  "version": 1,
+  "$schema": "https://getwimi.app/schema/v2.json",
+  "version": 2,
   "layouts": {
     "gap": "medium",
     "floatingApps": ["com.apple.systempreferences"]
@@ -24,7 +24,8 @@ Your settings live in `~/.config/wimi/config.json`. Edit them in any editor: Wim
 }
 ```
 
-- **Autocomplete:** editors such as VS Code read the `$schema` line and suggest settings and values. [The schema](https://getwimi.app/schema/v1.json) also lists every setting with its default.
+- **Upgrading from v1** saves the original as `config.v1.json` beside your settings and updates the version and Wimi schema link automatically. Older Wimi releases reject v2 files. Upgrade all Macs before sharing a v2 file, or keep separate copies.
+- **Autocomplete:** editors such as VS Code read the `$schema` line and suggest settings and values. [The schema](https://getwimi.app/schema/v2.json) also lists every setting with its default.
 - **Settings you leave out** keep their current value. To go back to a default, use `wimi config reset SETTING`.
 - **Mistakes** change nothing. Settings → Configuration and `wimi config validate` say what's wrong, and your last working settings stay active.
 - **Shortcuts** are written as `hyper+shift+left` or `cmd+alt+k`. `hyper` is Control, Option and Command together; `null` means no shortcut. Keys are named by their position on a US keyboard.

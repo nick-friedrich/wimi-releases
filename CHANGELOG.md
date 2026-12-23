@@ -2,6 +2,27 @@
 
 Downloads for every version are on the [Releases](https://github.com/nick-friedrich/wimi-releases/releases) page.
 
+## 1.9.0
+
+Make any window full size and back with one shortcut, choose exactly what Wimi tiles, and put the drawer and the workspace bar where you want them.
+
+**Syncing your settings file between Macs?** Update Wimi on all of them before syncing again. This version upgrades the file to a new format that older versions can't read. Your old file is kept as `config.v1.json`.
+
+### New
+- Hyper Return makes the focused window full size, and pressing it again puts it back exactly as it was. Works in Scrolling, Canvas, Staged and all split layouts. You can also right-click a window in the workspace bar or the drawer. Change the key in Settings → Shortcuts.
+- Show the workspace bar on all displays, only those with an active layout, or specific displays you choose in Settings → Workspace Bar. Right-click the bar to change displays or hide it on that monitor.
+- Tile only the apps you pick: set Tile automatically to “Only selected apps” in Settings → Layouts. Everything else floats until you join it yourself. The default stays all apps except your floating ones.
+- Open the drawer from any edge or in the center, and set the strip and hover edge independently. You can also double-tap the Caps Lock Hyper key to toggle the drawer.
+- Make the focused window bigger or smaller in 5% steps with Hyper + and Hyper - in Scrolling and Staged. The keys follow your keyboard layout, and you can change them in Settings → Shortcuts.
+
+### Improved
+- Adjust the Liquid Glass tint in Settings → Appearance.
+- The centered drawer keeps its size across tabs and shows windows and workspaces in grids.
+
+### Fixed
+- Hyper F puts a floated window back where it was: in Scrolling between the same neighbors at its old width, in other layouts in its old slot. Before, it came back in the wrong place at half width.
+- Window previews at display edges in Scrolling and Canvas are now sharp instead of slightly blurry.
+
 ## 1.8.0
 
 Control Wimi from the terminal, keep your settings in a text file, and follow windows as they move between layouts and workspaces.
