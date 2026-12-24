@@ -2,6 +2,24 @@
 
 Downloads for every version are on the [Releases](https://github.com/nick-friedrich/wimi-releases/releases) page.
 
+## 1.10.0
+
+Give the red, yellow and green window buttons a new job, so you can use your layouts with just the mouse.
+
+### New
+- Window buttons can do Wimi actions. Turn on each one you want in Settings → Window Buttons; all are off by default.
+  - Green makes a window in a layout full size, and clicking again puts it back. Double-click for macOS full screen.
+  - Yellow parks the window in its layout instead of sending it to the Dock. In Scrolling and Canvas it still minimizes.
+  - Red quits the app when you close its last window. Apps can still ask about unsaved changes, and you choose which ones keep running, such as Music or Messages.
+
+### Improved
+- In Scrolling and Canvas, previews between displays keep updating after you stop scrolling.
+
+### Fixed
+- An app that isn't responding no longer holds up Wimi for up to a minute when it starts, or for several seconds when it quits.
+- On multiple displays, a window whose toolbar stayed visible in the bottom-left corner is now hidden at the far right instead.
+- The update window no longer opens partly hidden behind the Settings window.
+
 ## 1.9.0
 
 Make any window full size and back with one shortcut, choose exactly what Wimi tiles, and put the drawer and the workspace bar where you want them.

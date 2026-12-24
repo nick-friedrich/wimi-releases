@@ -3,6 +3,31 @@
     <channel>
         <title>Wimi</title>
         <item>
+            <title>1.10.0</title>
+            <pubDate>Thu, 24 Dec 2026 12:32:55 +0100</pubDate>
+            <link>https://github.com/nick-friedrich/wimi-releases</link>
+            <sparkle:version>29</sparkle:version>
+            <sparkle:shortVersionString>1.10.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Give the red, yellow and green window buttons a new job, so you can use your layouts with just the mouse.
+
+### New
+- Window buttons can do Wimi actions. Turn on each one you want in Settings → Window Buttons; all are off by default.
+  - Green makes a window in a layout full size, and clicking again puts it back. Double-click for macOS full screen.
+  - Yellow parks the window in its layout instead of sending it to the Dock. In Scrolling and Canvas it still minimizes.
+  - Red quits the app when you close its last window. Apps can still ask about unsaved changes, and you choose which ones keep running, such as Music or Messages.
+
+### Improved
+- In Scrolling and Canvas, previews between displays keep updating after you stop scrolling.
+
+### Fixed
+- An app that isn't responding no longer holds up Wimi for up to a minute when it starts, or for several seconds when it quits.
+- On multiple displays, a window whose toolbar stayed visible in the bottom-left corner is now hidden at the far right instead.
+- The update window no longer opens partly hidden behind the Settings window.
+]]></description>
+            <enclosure url="https://github.com/nick-friedrich/wimi-releases/releases/download/v1.10.0/Wimi-1.10.0-29.dmg" length="9867787" type="application/octet-stream" sparkle:edSignature="cbLbXlJpCDrtKEJhjn7jrUNQ68wvoJFYgZDLbRhf2srK/1yNcRDsjjQtuv3dOC5yUtmXi+e40b0X9yU2bmOSDQ=="/>
+        </item>
+        <item>
             <title>1.9.0</title>
             <pubDate>Wed, 23 Dec 2026 08:37:53 +0100</pubDate>
             <link>https://github.com/nick-friedrich/wimi-releases</link>
