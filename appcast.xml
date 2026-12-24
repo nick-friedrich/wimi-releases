@@ -3,6 +3,23 @@
     <channel>
         <title>Wimi</title>
         <item>
+            <title>1.10.1</title>
+            <pubDate>Thu, 24 Dec 2026 13:02:30 +0100</pubDate>
+            <link>https://github.com/nick-friedrich/wimi-releases</link>
+            <sparkle:version>30</sparkle:version>
+            <sparkle:shortVersionString>1.10.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[A small update that makes updating Wimi easier.
+
+### Improved
+- Check for Updates… is now directly in the menu bar menu instead of under Help.
+
+### Fixed
+- Update windows open in front of your other windows instead of behind them. On automatic checks they don't take the keyboard focus. This works from the next update on: if you can't see the window while updating to this version, look behind your other windows.
+]]></description>
+            <enclosure url="https://github.com/nick-friedrich/wimi-releases/releases/download/v1.10.1/Wimi-1.10.1-30.dmg" length="9874032" type="application/octet-stream" sparkle:edSignature="RtUKW6saTIMOYxbiJfJlpQuvhajHGqoIqsSs1JGTf3F8olbxvKSTJdgbGCJEe5WI7rIXLkEa9i0DHnqhbMDQAw=="/>
+        </item>
+        <item>
             <title>1.10.0</title>
             <pubDate>Thu, 24 Dec 2026 12:32:55 +0100</pubDate>
             <link>https://github.com/nick-friedrich/wimi-releases</link>

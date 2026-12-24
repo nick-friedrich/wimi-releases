@@ -2,6 +2,16 @@
 
 Downloads for every version are on the [Releases](https://github.com/nick-friedrich/wimi-releases/releases) page.
 
+## 1.10.1
+
+A small update that makes updating Wimi easier.
+
+### Improved
+- Check for Updates… is now directly in the menu bar menu instead of under Help.
+
+### Fixed
+- Update windows open in front of your other windows instead of behind them. On automatic checks they don't take the keyboard focus. This works from the next update on: if you can't see the window while updating to this version, look behind your other windows.
+
 ## 1.10.0
 
 Give the red, yellow and green window buttons a new job, so you can use your layouts with just the mouse.
