@@ -2,6 +2,24 @@
 
 Downloads for every version are on the [Releases](https://github.com/nick-friedrich/wimi-releases/releases) page.
 
+## 1.11.0
+
+Learn Wimi by using it: a new welcome tour walks you through the drawer, layouts and workspaces with your own windows. Switching layouts got quicker too, and Wimi stays out of the way in games.
+
+### New
+- The welcome tour is now hands-on. Open the drawer, set up your Hyper key, arrange your windows, choose where the drawer and the workspace bar go, and send a window to another workspace. One click puts everything back. Open it anytime from the menu bar icon → Help → Welcome Tour….
+- Choose which layouts Hyper J and Hyper ⇧J go through, in Settings → Layouts or by right-clicking a layout.
+
+### Improved
+- One click on a tab in the drawer's Layout page now switches right away: Off, Fixed, Scrolling, Dwindle or Canvas. Fixed brings back the fixed layout you used last.
+- Hyper J now goes through fixed and custom layouts only. From Scrolling, Dwindle or Canvas, it brings back your last fixed layout. You can add Scrolling and Dwindle again in Settings → Layouts.
+- Pinned apps have their own place in the workspace bar, left of the windows, in every workspace and layout. Their icons keep their color, and a dot below shows which apps are running.
+- For new users, the 7-day Pro trial starts once you give Wimi Accessibility access, not when you first open it. Running trials don't change.
+- New installs send up to four anonymous events instead of one: setup started, trial started, first layout, and still in use after three days. Turn them off on the welcome screen or in Settings → General → Privacy.
+
+### Fixed
+- While macOS Game Mode is on, the drawer no longer opens when the pointer reaches the edge, and Wimi's shortcuts and ⌥Tab go to the game. They're back as soon as Game Mode turns off.
+
 ## 1.10.1
 
 A small update that makes updating Wimi easier.

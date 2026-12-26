@@ -74,7 +74,7 @@ Window history and clipboard data stay on your Mac. Wimi talks to the network on
 
 - **Updates:** once a day it loads the release list (`appcast.xml`) from this repo. You can turn this off in Settings → General.
 - **Your Pro license:** entering a key activates it with [Polar](https://polar.sh), our payment provider, which checks it again when Wimi starts.
-- **One anonymous event when your trial starts:** just the event and the Wimi version, no names or IDs. Turn it off on the welcome screen or in Settings → General → Privacy.
+- **At most four anonymous events, once each:** setup started, trial started, first layout, and still in use after three days. Just the event, the Wimi version and your system language, no names or IDs. Turn it off on the welcome screen or in Settings → General → Privacy.
 
 Details in the [privacy policy](https://getwimi.app/privacy).
 
