@@ -2,6 +2,21 @@
 
 Downloads for every version are on the [Releases](https://github.com/nick-friedrich/wimi-releases/releases) page.
 
+## 1.11.1
+
+Getting started with Wimi is quicker and calmer: the welcome tour is down to three short steps, and on new installs a layout leaves your other macOS Spaces alone.
+
+### New
+- Right-click a window in the workspace bar to quit its app, or right-click the bar itself to quit Wimi.
+
+### Improved
+- The welcome tour is much shorter: allow access, click a layout, open the drawer, done. Undo sits right next to the layouts. Shortcuts, Scrolling, the workspace bar, workspaces and extensions are optional lessons at the end.
+- New installs: a layout now arranges only the macOS Space you're on and leaves your other Spaces alone. If you already use Wimi, nothing changes; turn it on in Settings → Layouts → Separate layout on each macOS Space.
+
+### Fixed
+- With a separate layout on each macOS Space, a Space you add later no longer takes over the first Space's layout.
+- Put Everything Back in the welcome tour now restores your layouts on every macOS Space, not just the one you're on, and on displays pinned to a workspace.
+
 ## 1.11.0
 
 Learn Wimi by using it: a new welcome tour walks you through the drawer, layouts and workspaces with your own windows. Switching layouts got quicker too, and Wimi stays out of the way in games.

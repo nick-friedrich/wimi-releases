@@ -3,6 +3,28 @@
     <channel>
         <title>Wimi</title>
         <item>
+            <title>1.11.1</title>
+            <pubDate>Mon, 28 Dec 2026 21:47:08 +0100</pubDate>
+            <link>https://github.com/nick-friedrich/wimi-releases</link>
+            <sparkle:version>32</sparkle:version>
+            <sparkle:shortVersionString>1.11.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Getting started with Wimi is quicker and calmer: the welcome tour is down to three short steps, and on new installs a layout leaves your other macOS Spaces alone.
+
+### New
+- Right-click a window in the workspace bar to quit its app, or right-click the bar itself to quit Wimi.
+
+### Improved
+- The welcome tour is much shorter: allow access, click a layout, open the drawer, done. Undo sits right next to the layouts. Shortcuts, Scrolling, the workspace bar, workspaces and extensions are optional lessons at the end.
+- New installs: a layout now arranges only the macOS Space you're on and leaves your other Spaces alone. If you already use Wimi, nothing changes; turn it on in Settings → Layouts → Separate layout on each macOS Space.
+
+### Fixed
+- With a separate layout on each macOS Space, a Space you add later no longer takes over the first Space's layout.
+- Put Everything Back in the welcome tour now restores your layouts on every macOS Space, not just the one you're on, and on displays pinned to a workspace.
+]]></description>
+            <enclosure url="https://github.com/nick-friedrich/wimi-releases/releases/download/v1.11.1/Wimi-1.11.1-32.dmg" length="10162165" type="application/octet-stream" sparkle:edSignature="m9MHTbxDY7RYeK3q1P/8Q4JuE6sMN9X9JI7LUvzEqTOiuRD1+P6ouRR8x3t/WxdIArw+fbUOCAonP9WUxsdjDA=="/>
+        </item>
+        <item>
             <title>1.11.0</title>
             <pubDate>Sat, 26 Dec 2026 10:28:37 +0100</pubDate>
             <link>https://github.com/nick-friedrich/wimi-releases</link>
