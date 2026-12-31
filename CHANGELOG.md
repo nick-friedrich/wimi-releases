@@ -2,6 +2,28 @@
 
 Downloads for every version are on the [Releases](https://github.com/nick-friedrich/wimi-releases/releases) page.
 
+## 1.12.0
+
+Plug in a monitor, close the lid, come back: your windows now stay in their workspaces, in the order and size you left them. And ⇧-click opens an app beside the window you're using instead of replacing it.
+
+### New
+- **⇧-click opens beside.** Hold ⇧ and click an app in the Dock or the workspace bar: its window opens in the next slot of your layout, and the window you're using stays where it is. Handy for drag and drop. Also as Open Beside in a parked window's right-click menu.
+
+### Improved
+- Wimi remembers how your windows were arranged on each set of monitors, and puts them back when you connect or disconnect one.
+- **⌥Tab starts in your workspace.** With windows grouped by workspace, the switcher now lists the current workspace first and goes through its windows before the others.
+- **A simpler Layout tab.** The drawer shows five common layouts first and swaps in the ones you use. Show All Layouts has the rest. Presets, Apply to… and New Layout moved into the … menu at the top, Dwindle and Canvas into the More tab, and the focused window's border is now only in Settings → Appearance.
+- **A shorter Settings sidebar.** Window Switcher, Window Buttons, Dock Controls, App Rules and Configuration are now grouped under Advanced.
+
+### Fixed
+- Connecting or disconnecting a monitor, or closing the lid, no longer moves windows to another workspace.
+- Scrolling keeps the order and widths of its windows when monitors change.
+- Opening the lid with monitors connected no longer resets a workspace to your default layout.
+- Pinning a workspace to another monitor keeps the order and sizes of its windows.
+- **Ready for macOS 27.3.** If macOS blocks Wimi after the update, your layouts and workspaces now come back as soon as you allow it again, without restarting Wimi. Settings shows the new name of the permission and tells you when Wimi may only control some apps.
+- ⌥Tab scrolls to the selected window when it's further down the list.
+- With several monitors, the workspace bar no longer shows a workspace as empty while it's open on another monitor.
+
 ## 1.11.1
 
 Getting started with Wimi is quicker and calmer: the welcome tour is down to three short steps, and on new installs a layout leaves your other macOS Spaces alone.
